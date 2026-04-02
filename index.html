@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Visionary | Editorial Persona</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="app">
+      <div id="grain"></div>
+      
+      <header class="v-header">
+        <div class="v-container">
+          <div class="v-logo">VSNRY<span>_</span></div>
+          <div class="v-menu-trigger" id="v-menu-btn">MENU</div>
+        </div>
+      </header>
+
+      <div class="v-menu-overlay" id="v-menu-overlay">
+        <div class="v-menu-close" id="v-menu-close">CLOSE</div>
+        <nav class="v-menu-nav">
+          <ul>
+            <li><a href="#app">BAŞLANGIÇ</a></li>
+            <li><a href="#about-module">HİKAYE</a></li>
+            <li><a href="#work-scroll">SEÇKİ</a></li>
+            <li><a href="#footer">İLETİŞİM</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <main>
+        <section class="v-hero">
+          <div class="v-container">
+            <div class="v-hero-grid">
+              <div class="v-hero-title">
+                <h1 class="reveal-text">Fikirden <span>Forma</span> Yolculuk.</h1>
+                <p>Küratörlük, Tasarım ve Dijital Sanat Üzerine Bir Portfolyo.</p>
+              </div>
+              <div class="v-hero-media">
+                <img src="/editorial-hero.png" alt="Visionary Editorial">
+                <div class="v-hero-caption">© 2026 INDEX</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="v-about-module" id="about-module">
+          <div class="v-container">
+            <div class="v-bento-grid">
+              <div class="bento-item bio">
+                <h2>Hikaye</h2>
+                <p>Ben [İsim], her pikselin bir ağırlığı, her boşluğun bir sesi olduğuna inanıyorum. Visionary, bu felsefeyi dijital dünyada hayata geçirme biçimimdir.</p>
+              </div>
+              <div class="bento-item stats">
+                <div class="stat"><span>12k</span> Takipçi</div>
+                <div class="stat"><span>45+</span> Ödül</div>
+              </div>
+              <div class="bento-item expertise">
+                <h3>Uzmanlık</h3>
+                <ul>
+                  <li>Sanat Yönetimi</li>
+                  <li>Tipografi Kuramı</li>
+                  <li>Etkileşim Tasarımı</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="v-work-scroll" id="work-scroll">
+          <div class="v-container">
+            <div class="v-section-label">ÖNE ÇIKAN SEÇKİ</div>
+            <div class="v-work-list">
+              <div class="v-work-row">
+                <span class="v-id">01</span>
+                <h3>Atmosferik Tasarım</h3>
+                <span class="v-tag">Sanat Yönetimi</span>
+              </div>
+              <div class="v-work-row">
+                <span class="v-id">02</span>
+                <h3>Dijital Sadelik</h3>
+                <span class="v-tag">UI/UX</span>
+              </div>
+              <div class="v-work-row">
+                <span class="v-id">03</span>
+                <h3>Marka Arketipleri</h3>
+                <span class="v-tag">Branding</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="v-footer" id="footer">
+        <div class="v-container">
+          <h2>Birlikte bir <span>iz</span> bırakalım.</h2>
+          <div class="v-footer-links">
+            <a href="#">LinkedIn</a>
+            <a href="#">Instagram</a>
+            <a href="#">E-posta</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
